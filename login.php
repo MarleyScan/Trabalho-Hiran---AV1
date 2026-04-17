@@ -58,11 +58,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <form method="POST">
                 <input type="text" name="login" placeholder="Seu login" required>
                 <input type="password" name="senha" placeholder="Sua senha" required>
-                <button type="submit" onclick="alert('Função não implementada'); return false;">ENTRAR</button>
+                <button type="submit">ENTRAR</button>
             </form>
             
             <p style="text-align: center; margin-top: 20px;">
-                <a href="#" onclick="alert('Função não implementada'); return false;" style="font-size: 0.8rem; text-decoration: none; color: #8f9db3;">Não tem conta? Cadastre-se</a>
+                <a href="register.php" style="font-size: 0.8rem; text-decoration: none; color: #8f9db3;">Não tem conta? Cadastre-se</a>
             </p>
         </div>
     </div>
